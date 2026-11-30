@@ -55,7 +55,6 @@ const T = {
     number: (p) => `Number of ${p} licenses`,
     step2: '2. Your details',
     none: 'No products selected yet.',
-    notSure: 'Not sure? Find your plan →',
     firstName: 'First name',
     lastName: 'Last name',
     email: 'Work email',
@@ -104,7 +103,6 @@ const T = {
     number: (p) => `Anzahl der Lizenzen für ${p}`,
     step2: '2. Ihre Angaben',
     none: 'Noch keine Produkte ausgewählt.',
-    notSure: 'Unsicher? Plan finden →',
     firstName: 'Vorname',
     lastName: 'Nachname',
     email: 'Geschäftliche E-Mail',
@@ -153,7 +151,6 @@ const T = {
     number: (p) => `Nombre de licences ${p}`,
     step2: '2. Vos coordonnées',
     none: 'Aucun produit sélectionné.',
-    notSure: 'Vous hésitez ? Trouver votre offre →',
     firstName: 'Prénom',
     lastName: 'Nom',
     email: 'E-mail professionnel',
@@ -202,7 +199,6 @@ const T = {
     number: (p) => `Número de licencias de ${p}`,
     step2: '2. Sus datos',
     none: 'Aún no ha seleccionado productos.',
-    notSure: '¿No está seguro? Encuentre su plan →',
     firstName: 'Nombre',
     lastName: 'Apellidos',
     email: 'Correo electrónico de empresa',
@@ -251,7 +247,6 @@ const T = {
     number: (p) => `Aantal licenties voor ${p}`,
     step2: '2. Uw gegevens',
     none: 'Nog geen producten geselecteerd.',
-    notSure: 'Twijfelt u? Vind uw abonnement →',
     firstName: 'Voornaam',
     lastName: 'Achternaam',
     email: 'Zakelijk e-mailadres',
@@ -300,7 +295,6 @@ const T = {
     number: (p) => `Numero di licenze per ${p}`,
     step2: '2. I tuoi dati',
     none: 'Nessun prodotto selezionato.',
-    notSure: 'Non sei sicuro? Trova il tuo piano →',
     firstName: 'Nome',
     lastName: 'Cognome',
     email: 'E-mail aziendale',
@@ -351,7 +345,6 @@ const T = {
     number: (p) => `Liczba licencji dla ${p}`,
     step2: '2. Twoje dane',
     none: 'Nie wybrano jeszcze produktów.',
-    notSure: 'Nie wiesz, co wybrać? Znajdź swój plan →',
     firstName: 'Imię',
     lastName: 'Nazwisko',
     email: 'Służbowy e-mail',
@@ -594,7 +587,6 @@ export default function Contact({ quote, setQuote }) {
                   </button>
                   <p className={`qb__summary ${summary ? 'has-items' : ''}`}>
                     {summary || t.none}
-                    {' '}<L to="/foxit#plan">{t.notSure}</L>
                   </p>
                 </fieldset>
 

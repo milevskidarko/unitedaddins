@@ -195,7 +195,6 @@
 .qb__more:hover { border-color: var(--blue); }
 .qb__summary { margin-top: 10px; font-size: 13.5px; color: var(--muted); }
 .qb__summary.has-items { color: var(--ink-2); }
-.qb__summary a { color: var(--blue); font-weight: 600; white-space: nowrap; }
 .qb__fields { display: grid; gap: 14px; }
 
 .form__submit { width: 100%; margin-top: 6px; }
