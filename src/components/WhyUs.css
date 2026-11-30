@@ -175,7 +175,7 @@
 }
 .bento__a { grid-area: a; display: flex; flex-direction: column; }
 .bento__b { grid-area: b; }
-.bento__c { grid-area: c; }
+.bento__c { grid-area: c; display: flex; flex-direction: column; }
 .bento__d { grid-area: d; }
 .why-card { position: relative; overflow: hidden; }
 
@@ -200,8 +200,8 @@
 .bento__a .bento__stat { padding-top: 12px; }
 .bento__a .orbit { flex: 1; min-height: 300px; }
 
-/* Orbit: the areas we cover (Foxit, Mekko, Efficient Elements, product categories).
-   Six chips: ring and chip sizes are set so neighbours never touch while it spins (tested 320px–1920px). */
+/* Orbit: the areas we cover (Foxit, Presentations, product categories).
+   Five chips: ring and chip sizes are set so neighbours never touch while it spins (tested 320px–1920px). */
 /* Orbit: circle around the expertise badge */
 .orbit {
   position: relative;
@@ -308,6 +308,22 @@
   0%, 22%, 100% { background: transparent; color: #b6c4ec; border-color: rgba(255, 255, 255, 0.14); }
   4%, 18% { background: rgba(96, 165, 250, 0.22); color: #fff; border-color: rgba(143, 188, 255, 0.7); }
 }
+
+/* "Invoicing powered by Refrens" badge at the bottom of the service card (About page) */
+.refrens {
+  align-self: center;
+  margin-top: auto;
+  padding-top: 24px;
+}
+.refrens img {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: transform 0.3s var(--ease);
+}
+.refrens:hover img { transform: translateY(-3px); }
 
 /* All vendors → one contact: a column of labels, lines into the UA hub.
    Rows have equal height, so each line starts at the middle of its row. */

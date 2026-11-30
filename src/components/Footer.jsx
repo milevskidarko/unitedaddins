@@ -187,6 +187,15 @@ export default function Footer() {
               </a>
               <a href={`mailto:${SALES_EMAIL}`} aria-label={`Email ${SALES_EMAIL}`}><Mail /></a>
             </div>
+            <address className="footer__address">
+              <strong>Junajted Adins DOOEL</strong>
+              <br />
+              Ul. Sharski Odred br. 3/1-5
+              <br />
+              1000 Skopje
+              <br />
+              Republic of North Macedonia
+            </address>
           </div>
           {t.cols.map((c) => (
             <nav key={c.title} className="footer__col" aria-label={c.title}>

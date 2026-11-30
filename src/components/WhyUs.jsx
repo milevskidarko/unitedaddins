@@ -3,7 +3,7 @@ import CountUp from './CountUp.jsx'
 import { LogoMark } from './Logo.jsx'
 import Leader from './Leader.jsx'
 import { L, useLang, useT } from '../i18n.jsx'
-import { CATEGORIES, PRODUCTS } from '../products.js'
+import { CATEGORIES, PRESENTATIONS, PRODUCTS } from '../products.js'
 
 // "N → 1": Foxit + Mekko Graphics + Efficient Elements + every other vendor in products.js.
 const VENDOR_COUNT = 3 + new Set(PRODUCTS.map((p) => p.vendor)).size
@@ -351,10 +351,10 @@ const CASES = [
 export default function WhyUs({ compact = false }) {
   const t = useT(T)
   const lang = useLang()
-  // Orbit chips: the same entries as the Products menu — Foxit, Mekko Graphics, Efficient Elements and the
-  // product categories (full names, wrapping onto two lines where needed).
+  // Orbit chips: the same entries as the Products menu — Foxit, Presentations (Mekko Graphics and Efficient
+  // Elements) and the product categories (full names, wrapping onto two lines where needed).
   const categories = Object.values(CATEGORIES).map((c) => c[lang] || c.en)
-  const orbit = ['Foxit PDF Editor & eSign', 'Mekko Graphics', 'Efficient Elements', ...categories]
+  const orbit = ['Foxit PDF Editor & eSign', PRESENTATIONS[lang] || PRESENTATIONS.en, ...categories]
   const merge = [['Foxit', 'foxit'], ['Mekko Graphics'], ['Efficient Elements'], ...categories.map((c) => [c, 'cat'])]
   const H = compact ? 'h2' : 'h1'
   const Hc = compact ? 'h3' : 'h2'
@@ -423,6 +423,13 @@ export default function WhyUs({ compact = false }) {
             <ol className="cycle" aria-hidden="true">
               {t.service.cycle.map((c, i) => <li key={c} style={{ '--i': i }}>{c}</li>)}
             </ol>
+            {/* Refrens' own badge, carried over from the old About page (About only, not home). */}
+            {!compact && (
+              <a className="refrens" href="https://www.refrens.com/en/free-online-invoicing-software" target="_blank" rel="noopener noreferrer">
+                <img src="/badges/refrens.png" alt="Invoicing powered by Refrens.com" width="180" height="100" loading="lazy" />
+                <span className="sr-only"> {t.newTab}</span>
+              </a>
+            )}
           </article>
 
           {/* All vendors (Foxit, Mekko and the product categories) → one contact */}
