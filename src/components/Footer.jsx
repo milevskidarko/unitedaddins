@@ -27,6 +27,7 @@ const T = {
     ],
     rights: 'All rights reserved.',
     legal: 'All product names are trademarks of their respective owners.',
+    privacy: 'Privacy Policy',
     top: 'Back to top',
     linkedin: 'United Addins on LinkedIn',
   },
@@ -44,6 +45,7 @@ const T = {
     ],
     rights: 'Alle Rechte vorbehalten.',
     legal: 'Alle Produktnamen sind Marken ihrer jeweiligen Inhaber.',
+    privacy: 'Datenschutzerklärung',
     top: 'Nach oben',
     linkedin: 'United Addins auf LinkedIn',
   },
@@ -61,6 +63,7 @@ const T = {
     ],
     rights: 'Tous droits réservés.',
     legal: 'Tous les noms de produits sont des marques de leurs propriétaires respectifs.',
+    privacy: 'Politique de confidentialité',
     top: 'Retour en haut',
     linkedin: 'United Addins sur LinkedIn',
   },
@@ -78,6 +81,7 @@ const T = {
     ],
     rights: 'Todos los derechos reservados.',
     legal: 'Todos los nombres de productos son marcas comerciales de sus respectivos propietarios.',
+    privacy: 'Política de privacidad',
     top: 'Volver arriba',
     linkedin: 'United Addins en LinkedIn',
   },
@@ -95,6 +99,7 @@ const T = {
     ],
     rights: 'Alle rechten voorbehouden.',
     legal: 'Alle productnamen zijn handelsmerken van hun respectieve eigenaars.',
+    privacy: 'Privacybeleid',
     top: 'Terug naar boven',
     linkedin: 'United Addins op LinkedIn',
   },
@@ -112,6 +117,7 @@ const T = {
     ],
     rights: 'Tutti i diritti riservati.',
     legal: 'Tutti i nomi dei prodotti sono marchi dei rispettivi proprietari.',
+    privacy: 'Informativa sulla privacy',
     top: 'Torna su',
     linkedin: 'United Addins su LinkedIn',
   },
@@ -129,6 +135,7 @@ const T = {
     ],
     rights: 'Wszelkie prawa zastrzeżone.',
     legal: 'Wszystkie nazwy produktów są znakami towarowymi ich właścicieli.',
+    privacy: 'Polityka prywatności',
     top: 'Do góry',
     linkedin: 'United Addins na LinkedIn',
   },
@@ -214,6 +221,7 @@ export default function Footer() {
         <div className="footer__bottom">
           <p>© {new Date().getFullYear()} United Addins. {t.rights}</p>
           <p className="footer__legal">{t.legal}</p>
+          <L to="/privacy-policy" className="footer__privacy">{t.privacy}</L>
           <button
             type="button"
             className="footer__top-btn"

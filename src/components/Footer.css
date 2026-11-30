@@ -146,6 +146,8 @@
   color: #7f90c2;
 }
 .footer__legal { flex: 1; }
+.footer__privacy { font-weight: 600; color: #c9d4f5; transition: color 0.2s ease; }
+.footer__privacy:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .footer__top-btn {
   width: 44px;
   height: 44px;
@@ -186,6 +188,11 @@
 @media (max-width: 860px) {
   .footer__top { grid-template-columns: repeat(3, 1fr); }
   .footer__brand { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  /* Copyright and trademark note on their own rows, then privacy link + back-to-top. */
+  .footer__bottom p { flex: 1 0 100%; }
+  .footer__privacy { margin-right: auto; }
 }
 @media (max-width: 560px) {
   .footer__mail { width: 100%; }

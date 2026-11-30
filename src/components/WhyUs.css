@@ -310,20 +310,23 @@
 }
 
 /* "Invoicing powered by Refrens" badge at the bottom of the service card (About page) */
+.why:not(.why--compact) .cycle { margin-bottom: 24px; }
 .refrens {
   align-self: center;
   margin-top: auto;
-  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s var(--ease);
 }
-.refrens img {
-  display: block;
-  width: 180px;
-  max-width: 100%;
-  height: auto;
-  border-radius: 10px;
-  transition: transform 0.3s var(--ease);
-}
-.refrens:hover img { transform: translateY(-3px); }
+.refrens:hover { transform: translateY(-3px); background: rgba(255, 255, 255, 0.1); border-color: rgba(143, 188, 255, 0.5); }
+.refrens small { font-size: 13px; font-weight: 600; color: #dbe4ff; white-space: nowrap; }
+.refrens img { display: block; width: 138px; height: auto; border-radius: 6px; }
 
 /* All vendors → one contact: a column of labels, lines into the UA hub.
    Rows have equal height, so each line starts at the middle of its row. */

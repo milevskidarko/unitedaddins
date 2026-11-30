@@ -296,6 +296,16 @@ export const PAGES = {
     it: { title: 'Diventa partner — United Addins', description: 'Rivendi, implementa o raccomanda Foxit, Mekko Graphics e altro. Candidati come partner di United Addins — rivenditori, fornitori di servizi IT, segnalatori e produttori di software.' },
     pl: { title: 'Zostań partnerem — United Addins', description: 'Sprzedawaj, wdrażaj lub polecaj Foxit, Mekko Graphics i inne. Zgłoś się jako partner United Addins — resellerzy, dostawcy usług IT, partnerzy polecający i producenci oprogramowania.' },
   },
+  privacy: {
+    path: '/privacy-policy',
+    en: { title: 'Privacy Policy — United Addins', description: 'How United Addins collects, uses and protects the information you share with us.' },
+    de: { title: 'Datenschutzerklärung — United Addins', description: 'Wie United Addins die Informationen erhebt, verwendet und schützt, die Sie uns mitteilen.' },
+    fr: { title: 'Politique de confidentialité — United Addins', description: 'Comment United Addins collecte, utilise et protège les informations que vous nous communiquez.' },
+    es: { title: 'Política de privacidad — United Addins', description: 'Cómo United Addins recopila, utiliza y protege la información que usted comparte con nosotros.' },
+    nl: { title: 'Privacybeleid — United Addins', description: 'Hoe United Addins de informatie die u met ons deelt verzamelt, gebruikt en beschermt.' },
+    it: { title: 'Informativa sulla privacy — United Addins', description: 'Come United Addins raccoglie, utilizza e protegge le informazioni che condividi con noi.' },
+    pl: { title: 'Polityka prywatności — United Addins', description: 'Jak United Addins gromadzi, wykorzystuje i chroni informacje, które nam przekazujesz.' },
+  },
 }
 
 // '/foxit' + 'de' → '/de/foxit'; '/' + 'de' → '/de'

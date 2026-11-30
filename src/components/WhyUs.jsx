@@ -423,10 +423,11 @@ export default function WhyUs({ compact = false }) {
             <ol className="cycle" aria-hidden="true">
               {t.service.cycle.map((c, i) => <li key={c} style={{ '--i': i }}>{c}</li>)}
             </ol>
-            {/* Refrens' own badge, carried over from the old About page (About only, not home). */}
+            {/* Refrens badge from the old About page (About only, not home): their logo, our text on a dark tile. */}
             {!compact && (
               <a className="refrens" href="https://www.refrens.com/en/free-online-invoicing-software" target="_blank" rel="noopener noreferrer">
-                <img src="/badges/refrens.png" alt="Invoicing powered by Refrens.com" width="180" height="100" loading="lazy" />
+                <small lang="en">Invoicing Powered By</small>
+                <img src="/badges/refrens-logo.png" alt="Refrens.com" width="138" height="43" loading="lazy" />
                 <span className="sr-only"> {t.newTab}</span>
               </a>
             )}

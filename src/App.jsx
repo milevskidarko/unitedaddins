@@ -10,6 +10,7 @@ import EfficientElementsPage from './pages/EfficientElementsPage.jsx'
 import AboutPage from './pages/AboutPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
 import PartnerPage from './pages/PartnerPage.jsx'
+import PrivacyPage from './pages/PrivacyPage.jsx'
 import ProductsPage from './pages/ProductsPage.jsx'
 import ProductPage from './pages/ProductPage.jsx'
 import { PRODUCTS } from './products.js'
@@ -113,6 +114,7 @@ function PageRoutes() {
       <Route path="about" element={<AboutPage />} />
       <Route path="contact" element={<ContactPage />} />
       <Route path="partners" element={<PartnerPage />} />
+      <Route path="privacy-policy" element={<PrivacyPage />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   )
