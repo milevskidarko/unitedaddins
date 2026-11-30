@@ -385,9 +385,15 @@
 }
 
 /* Partner form: partnership types may be long words ("Softwarehersteller"), so they can wrap. */
-.qb__types--wrap .qb__type { white-space: normal; line-height: 1.2; height: auto; min-height: 40px; padding-block: 6px; }
-@media (max-width: 760px) {
-  .qb__types--wrap { grid-template-columns: repeat(2, 1fr); }
+.qb__types--wrap { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.qb__types--wrap .qb__type { white-space: normal; hyphens: auto; overflow-wrap: anywhere; line-height: 1.2; height: auto; min-height: 40px; padding-block: 6px; }
+/* Dutch: long labels, always two columns (:where keeps the phone rule below in charge). */
+:where(:lang(nl)) .qb__types--wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 1180px) {
+  .qb__types--wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 360px) {
+  .qb__types--wrap { grid-template-columns: minmax(0, 1fr); }
 }
 /* Partner form: products of interest as toggle chips. */
 .pchips { clear: both; display: flex; flex-wrap: wrap; gap: 8px; }

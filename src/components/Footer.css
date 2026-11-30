@@ -76,7 +76,8 @@
 }
 .footer__badge {
   margin-top: 20px;
-  display: inline-flex;
+  display: flex;
+  width: fit-content; /* own line, also where the logo is inline next to it (tablets) */
   align-items: center;
   gap: 8px;
   padding: 7px 12px 7px 8px;
@@ -189,7 +190,7 @@
   .footer__top { grid-template-columns: repeat(3, 1fr); }
   .footer__brand { grid-column: 1 / -1; }
 }
-@media (max-width: 760px) {
+@media (max-width: 860px) {
   /* Copyright and trademark note on their own rows, then privacy link + back-to-top. */
   .footer__bottom p { flex: 1 0 100%; }
   .footer__privacy { margin-right: auto; }

@@ -28,3 +28,8 @@
   background: linear-gradient(135deg, #3b82f6, #2449e8 55%, #6d4dff);
 }
 .privacy__link svg { width: 20px; height: 20px; }
+
+/* Small phones: "Datenschutzerklärung" must fit on one line. */
+@media (max-width: 400px) {
+  .privacy .section-title { font-size: 27px; }
+}
